@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+##this is my portfolio. Here is what I've been up to
 <!--
 **15michellee/15michellee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
