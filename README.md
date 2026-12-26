@@ -113,4 +113,4 @@ I studied how cornsnakes climb vertical surfaces in Emory's Department of Physic
 
 ## Contact
 
-Email me at [15michelle.lee@gmail.com](mailto:15michelle.lee@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE). [Resume link]
+Contact me at **15 firstname (dot) lastname (at) gmail (dot) com** or connect with me on [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE). [Resume link]
