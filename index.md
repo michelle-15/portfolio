@@ -7,9 +7,9 @@
 
 # Hi, I'm Michelle!
 
-I'm pursuing my Master's in Mechanical Engineering at UC Berkeley, concentrating in Product Design, and I'm a Product Manager at an automotive software company. My undergraduate degree is in Physics from Emory University.
+I'm currently pursuing my Master's in Mechanical Engineering at UC Berkeley, with a concentration in Product Design. I'm also a Product Manager at Sonatus. I earned a BS in physics magna cum laude from Emory University. 
+I'm looking for product design and product management roles. While I have a deeply analytical mind, I also love being creative.
 
-I'm looking for product design and product management roles.
 
 ## Featured projects
 
