@@ -2,41 +2,24 @@
 
 <img src="images/placeholder.svg" alt="Photo of Michelle" width="250">
 
-I'm currently pursuing my Master's in Mechanical Engineering at UC Berkeley, concentrating in Product Design. I'm also a Product Manager at Sonatus. I earned my undergraduate degree in Physics from Emory University.
+I'm currently pursuing my Master's in Mechanical Engineering at UC Berkeley, with a concentration in Product Design. I'm also a Product Manager at Sonatus. I earned a BS in physics magna cum laude from Emory University. 
+While I have a deeply analytical mind, I also love being creative. 
 
 [Work Experience](#work-experience) · [Projects](#projects) · [Skills](#skills) · [Research](#research) · [Interests](#interests) · [Contact](#contact)
 
 ---
 
-## Work Experience
-
-### Product Manager, Sonatus
-
-*[Start date] – Present*
-
-#### [Project name]
-
-- **Problem:** [What needed solving, and for whom]
-- **My role:** [What you owned]
-- **Outcome:** [Result or impact]
-
-#### [Project name]
-
-- **Problem:**
-- **My role:**
-- **Outcome:**
-
----
-
-## Projects
+## Technical Projects
 
 *UC Berkeley, Master's in Mechanical Engineering*
 
-### [Project name]
+### [Foundry Fastening]
+https://marinperez.github.io/foundry-fastening-site/ 
 
-[One-line summary]
+[Sensing, ]
 
 - **My contribution:**
+- Identify screw states: proud, seated, vs. no screw
 - **Tools and methods:**
 - **Result:**
 
@@ -88,6 +71,9 @@ I studied how cornsnakes climb vertical surfaces in Emory's Department of Physic
 
 ## Interests
 
+### Crochet
+
+
 ### Sculpture
 
 <figure>
@@ -113,4 +99,4 @@ I studied how cornsnakes climb vertical surfaces in Emory's Department of Physic
 
 ## Contact
 
-Contact me at **15 firstname (dot) lastname (at) gmail (dot) com** or connect with me on [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE). [Resume link]
+Contact me at **15 firstname (dot) lee (at) gmail (dot) com** or connect with me on [LinkedIn](https://www.linkedin.com/in/15michellee/). [Resume link]
