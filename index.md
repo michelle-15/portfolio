@@ -18,4 +18,4 @@ I'm looking for product design and product management roles.
 
 ## Contact
 
-Resume available on request. Message me on [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE).
+Contact me at 15 firstname (dot) lee (at) gmail (dot) com or connect with me on LinkedIn.Resume available on request. Message me on [LinkedIn](https://www.linkedin.com/in/15michellee/).
